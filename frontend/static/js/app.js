@@ -178,7 +178,9 @@ function openRename() {
     $("#rename-dialog").classList.remove("hidden");
     $("#rename-input").focus();
 }
+
 function closeRenameDialog() { $("#rename-dialog").classList.add("hidden"); }
+
 async function submitRename() {
     const t = $("#rename-input").value.trim();
     if (!t) return;
@@ -194,7 +196,9 @@ function openDelete() {
     document.querySelectorAll(".dropdown-menu").forEach((m) => m.remove());
     $("#delete-dialog").classList.remove("hidden");
 }
+
 function closeDeleteDialog() { $("#delete-dialog").classList.add("hidden"); }
+
 async function submitDelete() {
     await fetch(`${API}/chat/conversations/${state.menuId}`, { method: "DELETE", headers: hdr() });
     closeDeleteDialog();
