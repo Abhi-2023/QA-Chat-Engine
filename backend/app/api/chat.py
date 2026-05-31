@@ -77,9 +77,7 @@ async def get_messages_by_conversation_id(id, user=Depends(get_current_user), db
         return messages_history
     else:
         raise HTTPException(status_code=404, detail="Message Not Found")
-    
-    
-    
+
 @router.delete('/conversations/{conversation_id}')
 async def delete_conversation_by_id(conversation_id, user=Depends(get_current_user), db:AsyncSession=Depends(get_db)):
     result_convo = await db.execute(select(Conversation).where(Conversation.id == conversation_id, Conversation.user_id == user.id))
