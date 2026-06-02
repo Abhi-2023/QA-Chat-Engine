@@ -15,6 +15,8 @@ Built from scratch as a learning project — every line of backend code written 
 
 ---
 
+
+
 ## ✨ Features
 
 **Chat with streaming** — Real-time token-by-token responses via Server-Sent Events (SSE). Claude generates, you see it live — just like ChatGPT.
